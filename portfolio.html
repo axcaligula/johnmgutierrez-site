@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio · John M. Gutierrez</title>
+<meta name="claude:search" content="Artist website for painter John M. Gutierrez, laid out like a classic artist estate site with a bold black wordmark, uppercase menu, full-bleed hero painting and a row of latest works. Visitors browse paintings in a gallery with a full-screen viewer, read a short chronology, visit the shop and join a mailing list. White ground, black type and a hard red accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#111111,#f2f2f2);--mute:light-dark(#5a5a5a,#a9a9a9);--line:light-dark(#111111,#f2f2f2);--red:#e3201b;--soft:light-dark(#f3f3f3,#1a1a1a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+h1,h2,h3{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+html{scroll-padding-top:90px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.util{border-bottom:1px solid var(--line);font-size:13px}
+.util .wrap{display:flex;gap:22px;justify-content:flex-end;padding-block:8px;flex-wrap:wrap}
+.util a{text-decoration:none;font-weight:500}.util a:hover{color:var(--red)}
+header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:3px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:16px;flex-wrap:wrap}
+.mark{font-family:"Archivo Black",Impact,sans-serif;font-size:clamp(24px,4vw,38px);text-decoration:none;letter-spacing:-.01em;line-height:1}
+.mark span{color:var(--red)}
+nav.main{display:flex;gap:24px;flex-wrap:wrap;align-items:center;font-weight:700;font-size:14px}
+nav.main a,nav.main button{text-decoration:none;text-transform:uppercase;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:10px 0}
+nav.main a:hover,nav.main button:hover{color:var(--red)}
+.dd{position:relative}
+.dd ul{position:absolute;right:0;top:100%;list-style:none;margin:0;padding:8px 0;background:var(--bg);border:2px solid var(--line);min-width:190px;display:none}
+.dd.open ul{display:block}
+.dd li a{display:block;padding:8px 16px;text-transform:none;font-weight:500}
+</style>
+<div class="util"><div class="wrap">
+  <a href="index.html#latest">Explore latest</a>
+  <a href="index.html#works">Browse works</a>
+  <a href="https://www.instagram.com/johngutierrezart?fqnt=MWo3anluYmtkY21zMg%3D%3D&amp;utm_source=qr">Instagram</a>
+</div></div>
+<header class="top"><div class="wrap">
+  <a class="mark" href="index.html#top">JOHN M. GUTIERREZ<span>.</span></a>
+  <nav class="main" aria-label="Main">
+    <a href="index.html#works">Works</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="index.html#exhibitions">Exhibitions</a>
+    <a href="index.html#life">Life &amp; Work</a>
+    <div class="dd" id="dd">
+      <button id="ddBtn" aria-expanded="false" aria-controls="ddList">Resources ▾</button>
+      <ul id="ddList">
+        <li><a href="index.html#collections">Shop</a></li>
+        <li><a href="https://jackdmen.com/">JACKDMEN</a></li>
+        <li><a href="#contact">Press &amp; contact</a></li>
+        <li><a href="index.html#list">Mailing list</a></li>
+      </ul>
+    </div>
+  </nav>
+</div></header>
+
+<style>
+.pf{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:18px}
+.pf button{background:none;border:0;padding:0;cursor:zoom-in;text-align:left;color:inherit;font:inherit}
+.pf img{width:100%;aspect-ratio:791/1023;object-fit:cover;border:1px solid var(--line);transition:transform .3s}
+.pf button:hover img{transform:translateY(-4px)}
+.pf span{display:block;font-size:13px;margin-top:6px;color:var(--mute)}
+.pf button:hover span{color:var(--red)}
+.pfhead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.pfhead h2{margin:0}
+.pfhead p{margin:0;max-width:46ch;color:var(--mute)}
+</style>
+<section class="sec" style="border-bottom:0" id="portfolio"><div class="wrap">
+  <div class="pfhead"><h1 style="font-size:clamp(34px,5vw,56px)">Portfolio</h1><p>Art &amp; design portfolio: painting, prints, publishing and design. Tap a page to flip through it.</p></div>
+  <div class="pf" id="pf"></div>
+  <p style="margin:26px 0 0"><button class="btn" id="pfOpen">Read the portfolio</button></p>
+</div></section>
+
+<style>
+footer{background:#111;color:#f2f2f2;padding:48px 0 30px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:28px}
+footer h4{margin:0 0 10px;font-size:14px;text-transform:uppercase}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:6px 0}
+footer a{text-decoration:none}footer a:hover{color:var(--red)}
+footer .mark{color:#fff;display:inline-block;margin-bottom:10px}
+footer small{display:block;margin-top:36px;color:#aaa}
+</style>
+<footer id="contact"><div class="wrap">
+  <div class="cols">
+    <div><a class="mark" href="index.html#top">JOHN M. GUTIERREZ<span>.</span></a><p style="margin:0;color:#bbb">Philadelphia, PA</p></div>
+    <div><h4>Support</h4><ul>
+      <li>Contact: <a href="mailto:JohnGutierrez0@gmail.com">JohnGutierrez0@gmail.com</a></li>
+      <li><a href="mailto:JohnGutierrez0@gmail.com?subject=Press">Press</a></li>
+      <li><a href="https://jackdmen.storenvy.com/">Shop</a></li>
+    </ul></div>
+    <div><h4>Follow</h4><ul>
+      <li><a href="https://www.instagram.com/johngutierrezart?fqnt=MWo3anluYmtkY21zMg%3D%3D&amp;utm_source=qr">Instagram</a></li>
+      <li><a href="https://www.behance.net/johnmgutierrez">Behance</a></li>
+      <li><a href="https://www.linkedin.com/in/jmgcreative">LinkedIn</a></li>
+      <li><a href="https://jackdmen.com/">JACKDMEN.COM</a></li>
+      <li><a href="https://www.patreon.com/c/Jackdmen">Patreon</a></li>
+    </ul></div>
+  </div>
+  <small>© 2026 John M. Gutierrez. All artwork © the artist.</small>
+</div></footer>
+
+<style>
+#lb{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.94);color:#fff;display:none;grid-template-rows:1fr auto;padding:20px}
+#lb.on{display:grid}
+#lb figure{margin:0;display:grid;place-items:center;min-height:0}
+#lb img{max-height:calc(100vh - 130px);max-width:100%;object-fit:contain}
+#lb .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px;flex-wrap:wrap}
+#lb button{background:none;border:2px solid #fff;color:#fff;font:700 14px Inter,sans-serif;padding:10px 16px;cursor:pointer;min-height:44px}
+#lb button:hover{background:var(--red);border-color:var(--red)}
+#lbCap{font-family:"Archivo Black",Impact,sans-serif;font-size:20px}
+</style>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Artwork viewer">
+  <figure><img id="lbImg" alt=""></figure>
+  <div class="bar">
+    <span id="lbCap"></span>
+    <span><button id="lbPrev">← Prev</button> <button id="lbNext">Next →</button> <button id="lbClose">Close ✕</button></span>
+  </div>
+</div>
+
+<script>
+{
+const works=[
+  {src:"img/the-crowd.jpg",title:"The Crowd",blurb:"Men in denim pile across a corner under a yellow light.",alt:"Crowd of men shoving across a city street"},
+  {src:"img/street-scene.jpg",title:"Out in the Dark",blurb:"Acrylic and oil stick on paper, 45 × 45 in.",alt:"Neon street scene with a For Adults Only sign and sailor portrait"},
+  {src:"img/steve.jpg",title:"Raw Power (Steve McQueen)",blurb:"Acrylic paint on paper, 35 × 50 in.",alt:"Portrait of Steve McQueen in ink and red dots on a red background"}
+];
+const pages=["Cover","Contents","Bio","Contact","Paintings","Out in the Dark","Bandito","Process","Raw Power","Commissions","Inks, posters, prints","Day","Born to Lose","Night","Bathboy","Stickers","Featured in","Client list","The Outsiders","Comics","Ruff Haus","Ruff Haus interiors & merch","What the future holds","Rotten Mutt","JMG Studios","Thank you"].map((t,i)=>{const n=String(i+1).padStart(2,"0");return {src:`img/portfolio/p${n}.jpg`,thumb:`img/portfolio/t${n}.jpg`,title:`${i+1}. ${t}`,alt:`Portfolio page ${i+1}: ${t}`}});
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+if($("latestCards"))$("latestCards").innerHTML=works.map((w,i)=>`<button class="card" data-i="${i}"><div class="ph"><img src="${w.src}" alt="${esc(w.alt)}" loading="lazy"></div><h3>${esc(w.title)}</h3><p>${esc(w.blurb)}</p></button>`).join("");
+if($("grid"))$("grid").innerHTML=works.map((w,i)=>`<button data-i="${i}"><img src="${w.src}" alt="${esc(w.alt)}" loading="lazy"><span>${esc(w.title)}</span></button>`).join("");
+
+if($("pf"))$("pf").innerHTML=pages.map((p,i)=>`<button data-p="${i}"><img src="${p.thumb}" alt="${esc(p.alt)}" loading="lazy"><span>${esc(p.title)}</span></button>`).join("");
+
+let cur=0,last=null,set=works;
+const lb=$("lb");
+const show=i=>{cur=(i+set.length)%set.length;const w=set[cur];$("lbImg").src=w.src;$("lbImg").alt=w.alt;$("lbCap").textContent=set===pages?`${w.title}  (${cur+1} of ${set.length})`:w.title};
+const open=(list,i)=>{set=list;last=document.activeElement;show(i);lb.classList.add("on");$("lbClose").focus()};
+const close=()=>{lb.classList.remove("on");last?.focus()};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b)open(works,+b.dataset.i);const p=e.target.closest("[data-p]");if(p)open(pages,+p.dataset.p)});
+if($("pfOpen"))$("pfOpen").onclick=()=>open(pages,0);
+$("lbPrev").onclick=()=>show(cur-1);$("lbNext").onclick=()=>show(cur+1);$("lbClose").onclick=close;
+lb.addEventListener("click",e=>{if(e.target===lb||e.target.tagName==="FIGURE")close()});
+addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1)});
+
+const dd=$("dd"),ddBtn=$("ddBtn");
+ddBtn.onclick=e=>{e.stopPropagation();const o=dd.classList.toggle("open");ddBtn.setAttribute("aria-expanded",o)};
+document.addEventListener("click",()=>{dd.classList.remove("open");ddBtn.setAttribute("aria-expanded","false")});
+
+if($("listForm"))$("listForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const v=$("email").value.trim();
+  const href="mailto:JohnGutierrez0@gmail.com?subject="+encodeURIComponent("Add me to the list")+"&body="+encodeURIComponent(v);
+  $("listMsg").innerHTML='Almost there: <a href="'+href+'" style="color:#fff">send this email</a> to join (JohnGutierrez0@gmail.com).';
+  e.target.reset();
+});
+}
+</script>
+</body>
+</html>

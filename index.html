@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>John M. Gutierrez</title>
+<meta name="claude:search" content="Artist website for painter John M. Gutierrez, laid out like a classic artist estate site with a bold black wordmark, uppercase menu, full-bleed hero painting and a row of latest works. Visitors browse paintings in a gallery with a full-screen viewer, read a short chronology, visit the shop and join a mailing list. White ground, black type and a hard red accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#111111,#f2f2f2);--mute:light-dark(#5a5a5a,#a9a9a9);--line:light-dark(#111111,#f2f2f2);--red:#e3201b;--soft:light-dark(#f3f3f3,#1a1a1a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+h1,h2,h3{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+html{scroll-padding-top:90px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.util{border-bottom:1px solid var(--line);font-size:13px}
+.util .wrap{display:flex;gap:22px;justify-content:flex-end;padding-block:8px;flex-wrap:wrap}
+.util a{text-decoration:none;font-weight:500}.util a:hover{color:var(--red)}
+header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:3px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:16px;flex-wrap:wrap}
+.mark{font-family:"Archivo Black",Impact,sans-serif;font-size:clamp(24px,4vw,38px);text-decoration:none;letter-spacing:-.01em;line-height:1}
+.mark span{color:var(--red)}
+nav.main{display:flex;gap:24px;flex-wrap:wrap;align-items:center;font-weight:700;font-size:14px}
+nav.main a,nav.main button{text-decoration:none;text-transform:uppercase;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:10px 0}
+nav.main a:hover,nav.main button:hover{color:var(--red)}
+.dd{position:relative}
+.dd ul{position:absolute;right:0;top:100%;list-style:none;margin:0;padding:8px 0;background:var(--bg);border:2px solid var(--line);min-width:190px;display:none}
+.dd.open ul{display:block}
+.dd li a{display:block;padding:8px 16px;text-transform:none;font-weight:500}
+</style>
+<div class="util"><div class="wrap">
+  <a href="#latest">Explore latest</a>
+  <a href="#works">Browse works</a>
+  <a href="https://www.instagram.com/jackdmen/">Instagram</a>
+</div></div>
+<header class="top"><div class="wrap">
+  <a class="mark" href="#top">JOHN M. GUTIERREZ<span>.</span></a>
+  <nav class="main" aria-label="Main">
+    <a href="#works">Works</a>
+    <a href="#exhibitions">Exhibitions</a>
+    <a href="#life">Life &amp; Work</a>
+    <div class="dd" id="dd">
+      <button id="ddBtn" aria-expanded="false" aria-controls="ddList">Resources ▾</button>
+      <ul id="ddList">
+        <li><a href="#collections">Shop</a></li>
+        <li><a href="https://jackdmen.com/">JACKDMEN</a></li>
+        <li><a href="#contact">Press &amp; contact</a></li>
+        <li><a href="#list">Mailing list</a></li>
+      </ul>
+    </div>
+  </nav>
+</div></header>
+
+<style>
+.hero{position:relative;background:#111;color:#fff;min-height:min(78vh,720px);display:grid;align-items:end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.78),rgba(0,0,0,0) 55%)}
+.hero .wrap{position:relative;z-index:1;padding-block:40px;width:100%}
+.hero h1{font-size:clamp(36px,7vw,84px);max-width:14ch}
+.hero p{margin:14px 0 22px;max-width:52ch;font-size:17px}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;text-transform:uppercase;font-size:14px;border:0;cursor:pointer}
+.btn:hover{background:#fff;color:#111}
+</style>
+<section class="hero" id="top">
+  <img src="img/the-crowd.jpg" alt="Painting of a crowd of men in denim shoving across a city street under a yellow traffic light">
+  <div class="wrap">
+    <h1>Streets, bars and working men</h1>
+    <p>Paintings and drawings of city nightlife and working-class life, from Manhattan to Philadelphia.</p>
+    <a class="btn" href="#works">View the works</a>
+  </div>
+</section>
+
+<style>
+.sec{padding:64px 0;border-bottom:3px solid var(--line)}
+.sec h2{font-size:clamp(30px,4.5vw,48px);margin-bottom:28px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.head h2{margin:0}
+.more{font-weight:700;text-decoration:none}.more:hover{color:var(--red)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:28px}
+.card{background:none;border:0;padding:0;text-align:left;color:inherit;font:inherit;cursor:pointer}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:var(--soft)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.04)}
+.card h3{font-size:22px;margin:16px 0 6px}
+.card p{margin:0;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin-top:22px}
+</style>
+<section class="sec" id="latest"><div class="wrap">
+  <div class="head"><h2>Latest</h2><a class="more" href="#works">All works →</a></div>
+  <div class="cards" id="latestCards"></div>
+  <p class="note">Titles and captions are working placeholders. Swap in the real ones.</p>
+</div></section>
+
+<style>
+.grid{columns:3 300px;column-gap:24px}
+.grid button{display:block;width:100%;margin:0 0 24px;break-inside:avoid;background:none;border:0;padding:0;cursor:zoom-in;text-align:left;color:inherit;font:inherit}
+.grid img{width:100%}
+.grid span{display:block;font-weight:700;margin-top:8px}
+.grid button:hover span{color:var(--red)}
+</style>
+<section class="sec" id="works"><div class="wrap">
+  <h2>Works</h2>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.exh{display:grid;gap:0;border-top:2px solid var(--line)}
+.exh a{display:grid;grid-template-columns:minmax(0,9rem) minmax(0,1fr) auto;gap:20px;padding:20px 0;border-bottom:2px solid var(--line);text-decoration:none;align-items:baseline}
+.exh a:hover{color:var(--red)}
+.exh b{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:22px}
+@media(max-width:600px){.exh a{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="exhibitions"><div class="wrap">
+  <h2>Exhibitions</h2>
+  <div class="exh">
+    <a href="#contact"><span>Dec 2026</span><b>Art show, Philadelphia</b><span>Details soon →</span></a>
+    <a href="#life"><span>2013</span><b>NYC Comics Festival</b><span>RUFF HAUS #1 →</span></a>
+  </div>
+  <p class="note">Add venue names and dates for each show.</p>
+</div></section>
+
+<style>
+#life{background:var(--ink);color:var(--bg)}
+#life .cards p{color:inherit;opacity:.8}
+.dec{border-top:3px solid var(--red);padding-top:18px}
+.dec h3{font-size:clamp(30px,4vw,44px);margin-bottom:10px}
+#life .intro{max-width:62ch;font-size:17px;margin:-10px 0 34px;opacity:.85}
+</style>
+<section class="sec" id="life"><div class="wrap">
+  <h2>Life &amp; Work</h2>
+  <p class="intro">A short chronology of the comics, zines and paintings.</p>
+  <div class="cards">
+    <div class="dec"><h3>2013</h3><p>Draws and publishes the zine RUFF HAUS #1 on Lexington Avenue in Manhattan, releasing it at the NYC Comics Festival.</p></div>
+    <div class="dec"><h3>JACKDMEN</h3><p>Starts JACKDMEN, a line of comics, zines, stickers and shirts about boots, brass and working-class men.</p></div>
+    <div class="dec"><h3>Philadelphia</h3><p>Paints the city at street level: crowds, nightlife, adult-only blocks and hard-faced portraits.</p></div>
+  </div>
+</div></section>
+
+<style>
+.coll{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:36px;align-items:center}
+.coll img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top}
+.coll h3{font-size:clamp(28px,4vw,46px);margin-bottom:14px}
+.coll p{max-width:46ch;margin:0 0 24px}
+</style>
+<section class="sec" id="collections"><div class="wrap">
+  <div class="coll">
+    <img src="img/street-scene.jpg" alt="Painting of a neon street with a For Adults Only sign and a sailor portrait billboard" loading="lazy">
+    <div>
+      <h2 style="margin-bottom:12px">Collections</h2>
+      <h3>Prints, zines &amp; shirts</h3>
+      <p>Original work, prints and the JACKDMEN line of comics, stickers and shirts are available through the shop.</p>
+      <a class="btn" href="https://jackdmen.storenvy.com/">Visit the shop</a>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#list{background:var(--red);color:#fff;border-bottom:0}
+#list form{display:flex;gap:0;flex-wrap:wrap;max-width:560px}
+#list input{flex:1 1 240px;font:16px Inter,sans-serif;padding:14px;border:2px solid #fff;background:#fff;color:#111}
+#list button{background:#111;color:#fff;border:2px solid #111;font:700 14px Inter,sans-serif;text-transform:uppercase;padding:14px 22px;cursor:pointer;min-height:44px}
+#list p{max-width:52ch}
+#listMsg{font-weight:700;min-height:1.5em}
+</style>
+<section class="sec" id="list"><div class="wrap">
+  <h2>Stay in the loop</h2>
+  <p>New paintings, shows and drops, sent now and then.</p>
+  <form id="listForm">
+    <label for="email" style="position:absolute;left:-9999px">Email</label>
+    <input id="email" type="email" required placeholder="Email address" autocomplete="email">
+    <button type="submit">Subscribe</button>
+  </form>
+  <p id="listMsg" aria-live="polite"></p>
+</div></section>
+
+<style>
+footer{background:#111;color:#f2f2f2;padding:48px 0 30px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:28px}
+footer h4{margin:0 0 10px;font-size:14px;text-transform:uppercase}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:6px 0}
+footer a{text-decoration:none}footer a:hover{color:var(--red)}
+footer .mark{color:#fff;display:inline-block;margin-bottom:10px}
+footer small{display:block;margin-top:36px;color:#aaa}
+</style>
+<footer id="contact"><div class="wrap">
+  <div class="cols">
+    <div><a class="mark" href="#top">JOHN M. GUTIERREZ<span>.</span></a><p style="margin:0;color:#bbb">Philadelphia, PA</p></div>
+    <div><h4>Support</h4><ul>
+      <li>Contact: <a href="mailto:apollocaligula@gmail.com">apollocaligula@gmail.com</a></li>
+      <li><a href="mailto:apollocaligula@gmail.com?subject=Press">Press</a></li>
+      <li><a href="https://jackdmen.storenvy.com/">Shop</a></li>
+    </ul></div>
+    <div><h4>Follow</h4><ul>
+      <li><a href="https://www.instagram.com/jackdmen/">Instagram</a></li>
+      <li><a href="https://jackdmen.com/">JACKDMEN.COM</a></li>
+      <li><a href="https://www.patreon.com/c/Jackdmen">Patreon</a></li>
+    </ul></div>
+  </div>
+  <small>© 2026 John M. Gutierrez. All artwork © the artist.</small>
+</div></footer>
+
+<style>
+#lb{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.94);color:#fff;display:none;grid-template-rows:1fr auto;padding:20px}
+#lb.on{display:grid}
+#lb figure{margin:0;display:grid;place-items:center;min-height:0}
+#lb img{max-height:calc(100vh - 130px);max-width:100%;object-fit:contain}
+#lb .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px;flex-wrap:wrap}
+#lb button{background:none;border:2px solid #fff;color:#fff;font:700 14px Inter,sans-serif;padding:10px 16px;cursor:pointer;min-height:44px}
+#lb button:hover{background:var(--red);border-color:var(--red)}
+#lbCap{font-family:"Archivo Black",Impact,sans-serif;font-size:20px}
+</style>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Artwork viewer">
+  <figure><img id="lbImg" alt=""></figure>
+  <div class="bar">
+    <span id="lbCap"></span>
+    <span><button id="lbPrev">← Prev</button> <button id="lbNext">Next →</button> <button id="lbClose">Close ✕</button></span>
+  </div>
+</div>
+
+<script>
+{
+const works=[
+  {src:"img/the-crowd.jpg",title:"The Crowd",blurb:"Men in denim pile across a corner under a yellow light.",alt:"Crowd of men shoving across a city street"},
+  {src:"img/street-scene.jpg",title:"For Adults Only",blurb:"Neon, a sailor billboard and a long night on 125th.",alt:"Neon street scene with a For Adults Only sign and sailor portrait"},
+  {src:"img/steve.jpg",title:"Steve",blurb:"Portrait in ink and red dots on a hot red ground.",alt:"Ink portrait of a blond man covered in red dots on a red background"}
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+$("latestCards").innerHTML=works.map((w,i)=>`<button class="card" data-i="${i}"><div class="ph"><img src="${w.src}" alt="${esc(w.alt)}" loading="lazy"></div><h3>${esc(w.title)}</h3><p>${esc(w.blurb)}</p></button>`).join("");
+$("grid").innerHTML=works.map((w,i)=>`<button data-i="${i}"><img src="${w.src}" alt="${esc(w.alt)}" loading="lazy"><span>${esc(w.title)}</span></button>`).join("");
+
+let cur=0,last=null;
+const lb=$("lb");
+const show=i=>{cur=(i+works.length)%works.length;const w=works[cur];$("lbImg").src=w.src;$("lbImg").alt=w.alt;$("lbCap").textContent=w.title};
+const open=i=>{last=document.activeElement;show(i);lb.classList.add("on");$("lbClose").focus()};
+const close=()=>{lb.classList.remove("on");last?.focus()};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b)open(+b.dataset.i)});
+$("lbPrev").onclick=()=>show(cur-1);$("lbNext").onclick=()=>show(cur+1);$("lbClose").onclick=close;
+lb.addEventListener("click",e=>{if(e.target===lb||e.target.tagName==="FIGURE")close()});
+addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1)});
+
+const dd=$("dd"),ddBtn=$("ddBtn");
+ddBtn.onclick=e=>{e.stopPropagation();const o=dd.classList.toggle("open");ddBtn.setAttribute("aria-expanded",o)};
+document.addEventListener("click",()=>{dd.classList.remove("open");ddBtn.setAttribute("aria-expanded","false")});
+
+$("listForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const v=$("email").value.trim();
+  const href="mailto:apollocaligula@gmail.com?subject="+encodeURIComponent("Add me to the list")+"&body="+encodeURIComponent(v);
+  $("listMsg").innerHTML='Almost there: <a href="'+href+'" style="color:#fff">send this email</a> to join (apollocaligula@gmail.com).';
+  e.target.reset();
+});
+}
+</script>
+</body>
+</html>

@@ -40,12 +40,13 @@ nav.main a:hover,nav.main button:hover{color:var(--red)}
 <div class="util"><div class="wrap">
   <a href="#latest">Explore latest</a>
   <a href="#works">Browse works</a>
-  <a href="https://www.instagram.com/jackdmen/">Instagram</a>
+  <a href="https://www.instagram.com/johngutierrezart/">Instagram</a>
 </div></div>
 <header class="top"><div class="wrap">
   <a class="mark" href="#top">JOHN M. GUTIERREZ<span>.</span></a>
   <nav class="main" aria-label="Main">
     <a href="#works">Works</a>
+    <a href="#portfolio">Portfolio</a>
     <a href="#exhibitions">Exhibitions</a>
     <a href="#life">Life &amp; Work</a>
     <div class="dd" id="dd">
@@ -113,6 +114,23 @@ nav.main a:hover,nav.main button:hover{color:var(--red)}
 </div></section>
 
 <style>
+.pf{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:18px}
+.pf button{background:none;border:0;padding:0;cursor:zoom-in;text-align:left;color:inherit;font:inherit}
+.pf img{width:100%;aspect-ratio:791/1023;object-fit:cover;border:1px solid var(--line);transition:transform .3s}
+.pf button:hover img{transform:translateY(-4px)}
+.pf span{display:block;font-size:13px;margin-top:6px;color:var(--mute)}
+.pf button:hover span{color:var(--red)}
+.pfhead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.pfhead h2{margin:0}
+.pfhead p{margin:0;max-width:46ch;color:var(--mute)}
+</style>
+<section class="sec" id="portfolio"><div class="wrap">
+  <div class="pfhead"><h2>Portfolio</h2><p>Art &amp; design portfolio: painting, prints, publishing and design. Tap a page to flip through it.</p></div>
+  <div class="pf" id="pf"></div>
+  <p style="margin:26px 0 0"><button class="btn" id="pfOpen">Read the portfolio</button></p>
+</div></section>
+
+<style>
 .exh{display:grid;gap:0;border-top:2px solid var(--line)}
 .exh a{display:grid;grid-template-columns:minmax(0,9rem) minmax(0,1fr) auto;gap:20px;padding:20px 0;border-bottom:2px solid var(--line);text-decoration:none;align-items:baseline}
 .exh a:hover{color:var(--red)}
@@ -123,6 +141,7 @@ nav.main a:hover,nav.main button:hover{color:var(--red)}
   <h2>Exhibitions</h2>
   <div class="exh">
     <a href="#contact"><span>Dec 2026</span><b>Art show, Philadelphia</b><span>Details soon →</span></a>
+    <a href="#portfolio"><span>Collection</span><b>Eagle NYC</b><span>Bathboy, permanent collection →</span></a>
     <a href="#life"><span>2013</span><b>NYC Comics Festival</b><span>RUFF HAUS #1 →</span></a>
   </div>
   <p class="note">Add venue names and dates for each show.</p>
@@ -139,9 +158,10 @@ nav.main a:hover,nav.main button:hover{color:var(--red)}
   <h2>Life &amp; Work</h2>
   <p class="intro">A short chronology of the comics, zines and paintings.</p>
   <div class="cards">
-    <div class="dec"><h3>2013</h3><p>Draws and publishes the zine RUFF HAUS #1 on Lexington Avenue in Manhattan, releasing it at the NYC Comics Festival.</p></div>
-    <div class="dec"><h3>JACKDMEN</h3><p>Starts JACKDMEN, a line of comics, zines, stickers and shirts about boots, brass and working-class men.</p></div>
-    <div class="dec"><h3>Philadelphia</h3><p>Paints the city at street level: crowds, nightlife, adult-only blocks and hard-faced portraits.</p></div>
+    <div class="dec"><h3>1990s</h3><p>Born in 1990 in New Jersey to a Colombian family. Moves to Florida in 1992 and learns to draw in the back of his father's picture-framing shop. Later attends the Dreyfoos magnet art school.</p></div>
+    <div class="dec"><h3>2009–2020</h3><p>New York City. Studies cartooning at the School of Visual Arts, paints on paper nailed to the wall and draws the Day, Morning and Night series. Works at Titmouse and as a screen printer and designer for Hood by Air, Adult Swim and Donald Baechler.</p></div>
+    <div class="dec"><h3>2013–2017</h3><p>Stickers on the streets of Manhattan. RUFF HAUS #1 debuts at the NYC Comics Festival. Comics in Spider's Pee-Paw and Creeps Annual, and the cover of Churchfire #2. Bathboy joins the Eagle NYC permanent collection.</p></div>
+    <div class="dec"><h3>Philadelphia</h3><p>Paints portraits, commissions and street scenes like Bandito and Raw Power, and runs JACKDMEN: comics, zines, stickers and shirts.</p></div>
   </div>
 </div></section>
 
@@ -196,12 +216,14 @@ footer small{display:block;margin-top:36px;color:#aaa}
   <div class="cols">
     <div><a class="mark" href="#top">JOHN M. GUTIERREZ<span>.</span></a><p style="margin:0;color:#bbb">Philadelphia, PA</p></div>
     <div><h4>Support</h4><ul>
-      <li>Contact: <a href="mailto:apollocaligula@gmail.com">apollocaligula@gmail.com</a></li>
-      <li><a href="mailto:apollocaligula@gmail.com?subject=Press">Press</a></li>
+      <li>Contact: <a href="mailto:JohnGutierrez0@gmail.com">JohnGutierrez0@gmail.com</a></li>
+      <li><a href="mailto:JohnGutierrez0@gmail.com?subject=Press">Press</a></li>
       <li><a href="https://jackdmen.storenvy.com/">Shop</a></li>
     </ul></div>
     <div><h4>Follow</h4><ul>
-      <li><a href="https://www.instagram.com/jackdmen/">Instagram</a></li>
+      <li><a href="https://www.instagram.com/johngutierrezart/">Instagram</a></li>
+      <li><a href="https://www.behance.net/johnmgutierrez">Behance</a></li>
+      <li><a href="https://www.linkedin.com/in/jmgcreative">LinkedIn</a></li>
       <li><a href="https://jackdmen.com/">JACKDMEN.COM</a></li>
       <li><a href="https://www.patreon.com/c/Jackdmen">Patreon</a></li>
     </ul></div>
@@ -231,20 +253,24 @@ footer small{display:block;margin-top:36px;color:#aaa}
 {
 const works=[
   {src:"img/the-crowd.jpg",title:"The Crowd",blurb:"Men in denim pile across a corner under a yellow light.",alt:"Crowd of men shoving across a city street"},
-  {src:"img/street-scene.jpg",title:"For Adults Only",blurb:"Neon, a sailor billboard and a long night on 125th.",alt:"Neon street scene with a For Adults Only sign and sailor portrait"},
-  {src:"img/steve.jpg",title:"Steve",blurb:"Portrait in ink and red dots on a hot red ground.",alt:"Ink portrait of a blond man covered in red dots on a red background"}
+  {src:"img/street-scene.jpg",title:"Out in the Dark",blurb:"Acrylic and oil stick on paper, 45 × 45 in.",alt:"Neon street scene with a For Adults Only sign and sailor portrait"},
+  {src:"img/steve.jpg",title:"Raw Power (Steve McQueen)",blurb:"Acrylic paint on paper, 35 × 50 in.",alt:"Portrait of Steve McQueen in ink and red dots on a red background"}
 ];
+const pages=["Cover","Contents","Bio","Contact","Paintings","Out in the Dark","Bandito","Process","Raw Power","Commissions","Inks, posters, prints","Day","Born to Lose","Night","Bathboy","Stickers","Featured in","Client list"].map((t,i)=>{const n=String(i+1).padStart(2,"0");return {src:`img/portfolio/p${n}.jpg`,thumb:`img/portfolio/t${n}.jpg`,title:`${i+1}. ${t}`,alt:`Portfolio page ${i+1}: ${t}`}});
 const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
 $("latestCards").innerHTML=works.map((w,i)=>`<button class="card" data-i="${i}"><div class="ph"><img src="${w.src}" alt="${esc(w.alt)}" loading="lazy"></div><h3>${esc(w.title)}</h3><p>${esc(w.blurb)}</p></button>`).join("");
 $("grid").innerHTML=works.map((w,i)=>`<button data-i="${i}"><img src="${w.src}" alt="${esc(w.alt)}" loading="lazy"><span>${esc(w.title)}</span></button>`).join("");
 
-let cur=0,last=null;
+$("pf").innerHTML=pages.map((p,i)=>`<button data-p="${i}"><img src="${p.thumb}" alt="${esc(p.alt)}" loading="lazy"><span>${esc(p.title)}</span></button>`).join("");
+
+let cur=0,last=null,set=works;
 const lb=$("lb");
-const show=i=>{cur=(i+works.length)%works.length;const w=works[cur];$("lbImg").src=w.src;$("lbImg").alt=w.alt;$("lbCap").textContent=w.title};
-const open=i=>{last=document.activeElement;show(i);lb.classList.add("on");$("lbClose").focus()};
+const show=i=>{cur=(i+set.length)%set.length;const w=set[cur];$("lbImg").src=w.src;$("lbImg").alt=w.alt;$("lbCap").textContent=set===pages?`${w.title}  (${cur+1} of ${set.length})`:w.title};
+const open=(list,i)=>{set=list;last=document.activeElement;show(i);lb.classList.add("on");$("lbClose").focus()};
 const close=()=>{lb.classList.remove("on");last?.focus()};
-document.addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b)open(+b.dataset.i)});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b)open(works,+b.dataset.i);const p=e.target.closest("[data-p]");if(p)open(pages,+p.dataset.p)});
+$("pfOpen").onclick=()=>open(pages,0);
 $("lbPrev").onclick=()=>show(cur-1);$("lbNext").onclick=()=>show(cur+1);$("lbClose").onclick=close;
 lb.addEventListener("click",e=>{if(e.target===lb||e.target.tagName==="FIGURE")close()});
 addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1)});
@@ -256,8 +282,8 @@ document.addEventListener("click",()=>{dd.classList.remove("open");ddBtn.setAttr
 $("listForm").addEventListener("submit",e=>{
   e.preventDefault();
   const v=$("email").value.trim();
-  const href="mailto:apollocaligula@gmail.com?subject="+encodeURIComponent("Add me to the list")+"&body="+encodeURIComponent(v);
-  $("listMsg").innerHTML='Almost there: <a href="'+href+'" style="color:#fff">send this email</a> to join (apollocaligula@gmail.com).';
+  const href="mailto:JohnGutierrez0@gmail.com?subject="+encodeURIComponent("Add me to the list")+"&body="+encodeURIComponent(v);
+  $("listMsg").innerHTML='Almost there: <a href="'+href+'" style="color:#fff">send this email</a> to join (JohnGutierrez0@gmail.com).';
   e.target.reset();
 });
 }

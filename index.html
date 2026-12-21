@@ -74,7 +74,7 @@ nav.main a:hover,nav.main button:hover{color:var(--red)}
 <section class="hero" id="top">
   <img src="img/the-crowd.jpg" alt="Painting of a crowd of men in denim shoving across a city street under a yellow traffic light">
   <div class="wrap">
-    <h1>Streets, bars and working men</h1>
+    <h1>Streets, bars and the working poor</h1>
     <p>Paintings and drawings of city nightlife and working-class life, from Manhattan to Philadelphia.</p>
     <a class="btn" href="#works">View the works</a>
   </div>
@@ -98,7 +98,6 @@ nav.main a:hover,nav.main button:hover{color:var(--red)}
 <section class="sec" id="latest"><div class="wrap">
   <div class="head"><h2>Latest</h2><a class="more" href="#works">All works →</a></div>
   <div class="cards" id="latestCards"></div>
-  <p class="note">Titles and captions are working placeholders. Swap in the real ones.</p>
 </div></section>
 
 <style>
@@ -235,9 +234,9 @@ footer small{display:block;margin-top:36px;color:#aaa}
 <script>
 {
 const works=[
-  {src:"img/the-crowd.jpg",title:"The Crowd",blurb:"Men in denim pile across a corner under a yellow light.",alt:"Crowd of men shoving across a city street"},
-  {src:"img/street-scene.jpg",title:"Out in the Dark",blurb:"Acrylic and oil stick on paper, 45 × 45 in.",alt:"Neon street scene with a For Adults Only sign and sailor portrait"},
-  {src:"img/steve.jpg",title:"Raw Power (Steve McQueen)",blurb:"Acrylic paint on paper, 35 × 50 in.",alt:"Portrait of Steve McQueen in ink and red dots on a red background"}
+  {src:"img/the-crowd.jpg",title:"The Crowd",blurb:"Somebody always throws the first one.",alt:"Crowd of men shoving across a city street"},
+  {src:"img/street-scene.jpg",title:"Out in the Dark",blurb:"The sailor sees everything. He never tells.",alt:"Neon street scene with a For Adults Only sign and sailor portrait"},
+  {src:"img/steve.jpg",title:"Raw Power",blurb:"Shot from a cannon. Still standing.",alt:"Portrait of Steve McQueen in ink and red dots on a red background"}
 ];
 const pages=["Cover","Contents","Bio","Contact","Paintings","Out in the Dark","Bandito","Process","Raw Power","Commissions","Inks, posters, prints","Day","Born to Lose","Night","Bathboy","Stickers","Featured in","Client list","The Outsiders","Comics","Ruff Haus","Ruff Haus interiors & merch","What the future holds","Rotten Mutt","JMG Studios","Thank you"].map((t,i)=>{const n=String(i+1).padStart(2,"0");return {src:`img/portfolio/p${n}.jpg`,thumb:`img/portfolio/t${n}.jpg`,title:`${i+1}. ${t}`,alt:`Portfolio page ${i+1}: ${t}`}});
 const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));

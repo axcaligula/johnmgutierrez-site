@@ -87,6 +87,16 @@ nav.main a:hover,nav.main button:hover{color:var(--red)}
       <button class="btn" type="button" data-read="teardropolis">Read it →</button>
     </div>
   </div>
+  <div class="cm-hero" style="margin-top:80px">
+    <button class="cm-cover" type="button" data-read="outsiders" aria-label="Open The Outsiders comic"><img src="comics/outsiders/cover.jpg" alt="Cover of The Outsiders comic: two figures in white and red ink on dark gray"></button>
+    <div>
+      <small>Comic book design · 2012</small>
+      <h2>The Outsiders</h2>
+      <p class="cry">Greasers can't walk alone.</p>
+      <p class="by">After S.E. Hinton. Drawn by John M. Gutierrez</p>
+      <button class="btn" type="button" data-read="outsiders">Read it →</button>
+    </div>
+  </div>
 </div></section>
 
 <style>
@@ -181,8 +191,8 @@ html.reading,html.reading body{overflow:hidden}
 #reader.on{display:flex}
 .rd-top{position:absolute;top:12px;left:16px;right:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff}
 .rd-top b{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:clamp(16px,2.4vw,24px)}
-.rd-stage{--pw:min(74vh,44vw);width:calc(var(--pw)*2);height:var(--pw);margin-top:36px}
-.rd-stage.one{--pw:min(68vh,88vw);width:var(--pw)}
+.rd-stage{--ph:min(74vh,calc(44vw/var(--ar,1)));--pw:calc(var(--ph)*var(--ar,1));width:calc(var(--pw)*2);height:var(--ph);margin-top:36px}
+.rd-stage.one{--ph:min(68vh,calc(88vw/var(--ar,1)));width:var(--pw)}
 .rd-book{position:relative;width:100%;height:100%;perspective:2600px;transition:transform .6s ease}
 .rd-leaf{position:absolute;top:0;left:50%;width:50%;height:100%;transform-origin:left center;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.4,.2,.2,1)}
 .rd-stage.one .rd-leaf{left:0;width:100%}
@@ -207,11 +217,11 @@ html.reading,html.reading body{overflow:hidden}
 </div>
 <script>
 {
-const BOOKS={teardropolis:{dir:"comics/teardropolis",n:48,t:"The Apes & The Angel in Teardropolis"}};
+const BOOKS={teardropolis:{dir:"comics/teardropolis",n:48,ar:1,t:"The Apes & The Angel in Teardropolis",lbl:"Panel"},outsiders:{dir:"comics/outsiders",n:8,ar:1288/1667,t:"The Outsiders",lbl:"Page"}};
 const R=document.getElementById("reader"),st=document.getElementById("rdstage"),bk=document.getElementById("rdbook"),cnt=document.getElementById("rdcount");
 let B=BOOKS.teardropolis,mode="",i=0,last=null;
 const src=k=>`${B.dir}/s${String(k).padStart(2,"0")}.jpg`;
-const face=(k,c)=>`<div class="rd-face ${c}"><img src="${src(k)}" alt="Panel ${k} of ${B.n}" loading="lazy"></div>`;
+const face=(k,c)=>`<div class="rd-face ${c}"><img src="${src(k)}" alt="${B.lbl} ${k} of ${B.n}" loading="lazy"></div>`;
 const want=()=>matchMedia("(max-width:760px)").matches?"one":"two";
 const max=()=>mode==="one"?B.n-1:B.n/2;
 function build(m){mode=m;st.classList.toggle("one",m==="one");let h="";
@@ -225,7 +235,7 @@ function draw(){const L=[...bk.children],n=L.length;
   else{bk.style.transform="none";cnt.textContent=`${i+1} of ${B.n}`}
   document.getElementById("rdprev").disabled=i===0;document.getElementById("rdnext").disabled=i>=max()}
 function go(d){i=Math.max(0,Math.min(max(),i+d));draw()}
-function open(key){B=BOOKS[key];document.getElementById("rdtitle").textContent=B.t;last=document.activeElement;i=0;build(want());R.classList.add("on");document.documentElement.classList.add("reading");document.getElementById("rdnext").focus()}
+function open(key){B=BOOKS[key];st.style.setProperty("--ar",B.ar);document.getElementById("rdtitle").textContent=B.t;last=document.activeElement;i=0;build(want());R.classList.add("on");document.documentElement.classList.add("reading");document.getElementById("rdnext").focus()}
 function close(){R.classList.remove("on");document.documentElement.classList.remove("reading");last?.focus()}
 document.querySelectorAll("[data-read]").forEach(b=>b.addEventListener("click",()=>open(b.dataset.read)));
 document.getElementById("rdnext").onclick=()=>go(1);document.getElementById("rdprev").onclick=()=>go(-1);document.getElementById("rdclose").onclick=close;

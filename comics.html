@@ -217,7 +217,7 @@ html.reading,html.reading body{overflow:hidden}
 </div>
 <script>
 {
-const BOOKS={teardropolis:{dir:"comics/teardropolis",n:48,ar:1,t:"The Apes & The Angel in Teardropolis",lbl:"Panel"},outsiders:{dir:"comics/outsiders",n:8,ar:1288/1667,t:"The Outsiders",lbl:"Page"}};
+const BOOKS={teardropolis:{dir:"comics/teardropolis",n:48,ar:1,t:"The Apes & The Angel in Teardropolis",lbl:"Panel"},outsiders:{dir:"comics/outsiders",n:8,ar:1288/1667,t:"The Outsiders",lbl:"Page",cover:1}};
 const R=document.getElementById("reader"),st=document.getElementById("rdstage"),bk=document.getElementById("rdbook"),cnt=document.getElementById("rdcount");
 let B=BOOKS.teardropolis,mode="",i=0,last=null;
 const src=k=>`${B.dir}/s${String(k).padStart(2,"0")}.jpg`;
@@ -231,8 +231,8 @@ function build(m){mode=m;st.classList.toggle("one",m==="one");let h="";
 function draw(){const L=[...bk.children],n=L.length;
   L.forEach((l,k)=>{const t=k<i;l.classList.toggle("t",t);l.style.zIndex=t?k+1:n-k;l.style.visibility=(k<i-2||k>i+2)?"hidden":""});
   if(mode==="two"){bk.style.transform=i===0?"translateX(-25%)":(i===n?"translateX(25%)":"none");
-    cnt.textContent=i===0?"Cover":(i===n?"The end":`${2*i} – ${2*i+1} of ${B.n}`)}
-  else{bk.style.transform="none";cnt.textContent=`${i+1} of ${B.n}`}
+    cnt.textContent=i===0?"Cover":(i===n?"The end":(B.cover?`Pages ${2*i-1}–${2*i} of ${B.n-2}`:`${2*i} – ${2*i+1} of ${B.n}`))}
+  else{bk.style.transform="none";cnt.textContent=B.cover?(i===0?"Cover":(i===B.n-1?"The end":`Page ${i} of ${B.n-2}`)):`${i+1} of ${B.n}`}
   document.getElementById("rdprev").disabled=i===0;document.getElementById("rdnext").disabled=i>=max()}
 function go(d){i=Math.max(0,Math.min(max(),i+d));draw()}
 function open(key){B=BOOKS[key];st.style.setProperty("--ar",B.ar);document.getElementById("rdtitle").textContent=B.t;last=document.activeElement;i=0;build(want());R.classList.add("on");document.documentElement.classList.add("reading");document.getElementById("rdnext").focus()}
